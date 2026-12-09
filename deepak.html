@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Deepak Kumar Mishra, a young cybersecurity researcher and Computer Engineering student.">
+<title>Deepak Kumar Mishra | Cybersecurity Researcher</title>
+<style>
+:root{--bg:#070b12;--panel:#0d1522;--panel2:#101d2c;--text:#e8f1f8;--muted:#9aabba;--green:#43f0a3;--cyan:#55d9ff;--line:rgba(100,220,190,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#102638 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(85,217,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(85,217,255,.12) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}.nav{position:sticky;top:0;z-index:5;background:rgba(7,11,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}.links{display:flex;gap:25px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--green)}.menu{display:none;color:var(--green);background:none;border:1px solid var(--line);padding:7px 11px;border-radius:8px}
+.hero{min-height:660px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center;padding:85px 0 90px}.eyebrow{color:var(--green);font:600 .82rem ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.05;letter-spacing:-.055em;margin:18px 0}.hero h1 span{color:var(--green)}.role{font-size:clamp(1.15rem,2.4vw,1.65rem);color:#c5d6e3}.intro{max-width:610px;color:var(--muted);font-size:1.05rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;font-weight:700;border:1px solid var(--green);transition:.2s}.primary{background:var(--green);color:#06110d}.secondary{color:var(--green);background:transparent}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #43f0a322}.terminal{border:1px solid rgba(67,240,163,.3);border-radius:15px;background:linear-gradient(145deg,#101e2b,#09111b);box-shadow:0 25px 80px #0008;overflow:hidden}.termhead{display:flex;gap:7px;padding:15px;border-bottom:1px solid var(--line);color:var(--muted);font: .8rem ui-monospace,monospace}.dot{width:9px;height:9px;border-radius:50%;background:#ff647c}.dot:nth-child(2){background:#ffc65b}.dot:nth-child(3){background:var(--green)}.termcontent{padding:25px;font: .9rem/2 ui-monospace,monospace;color:#b5c9d6}.prompt{color:var(--green)}.termcontent strong{color:var(--cyan);font-weight:500}.cursor{display:inline-block;width:8px;height:16px;background:var(--green);vertical-align:middle;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+section{padding:82px 0}.sectiontag{color:var(--green);font:600 .78rem ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}.sectiontitle{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:8px 0 28px}.lead{max-width:760px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:24px}.card h3{margin:0 0 9px;font-size:1.15rem}.card p{margin:0;color:var(--muted)}.icon{color:var(--green);font:1.4rem ui-monospace,monospace;margin-bottom:12px}.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.chip{padding:8px 13px;border:1px solid rgba(85,217,255,.24);border-radius:7px;background:#0c1a27;color:#c7e8f1;font-size:.9rem}.project{border-left:3px solid var(--green)}.project .meta{color:var(--green);font: .78rem ui-monospace,monospace;letter-spacing:.08em}.project h3{font-size:1.4rem;margin:10px 0}.project p{color:var(--muted)}.note{font-size:.88rem;color:#8fa5b5;margin-top:15px}.timeline{display:grid;grid-template-columns:180px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.timeline .when{color:var(--green);font: .85rem ui-monospace,monospace}.timeline p{margin:5px 0 0;color:var(--muted)}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;background:linear-gradient(120deg,#102b32,#0d1826);border:1px solid rgba(67,240,163,.3);padding:32px;border-radius:15px}.contactbox p{color:var(--muted);margin:0}.contactlinks{display:flex;gap:12px;flex-wrap:wrap}.contactlinks a{color:var(--green);border:1px solid var(--line);border-radius:8px;padding:10px 13px}.footer{padding:25px 0;border-top:1px solid var(--line);color:#8195a5;font-size:.85rem}.footerin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#09111b;padding:18px 5%;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:5px}section{padding:65px 0}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#home">DM<span>.</span></a>
+  <nav class="links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">// Independent mindset. Responsible security.</div>
+    <h1>Deepak Kumar<br><span>Mishra.</span></h1>
+    <div class="role">Young Cybersecurity Researcher</div>
+    <p class="intro">Computer Engineering student driven by curiosity about how systems work, where they fail, and how they can be made more secure. Focused on learning offensive security through ethical, authorized research.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="terminal" aria-label="Cybersecurity themed terminal illustration">
+    <div class="termhead"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px">deepak@research:~</span></div>
+    <div class="termcontent">
+      <div><span class="prompt">deepak@research</span>:~$ whoami</div>
+      <strong>Young Cybersecurity Researcher</strong>
+      <div><span class="prompt">deepak@research</span>:~$ focus</div>
+      <strong>Offensive Security &amp; Pentesting</strong>
+      <div><span class="prompt">deepak@research</span>:~$ education</div>
+      <strong>Computer Engineering · Semester 1</strong>
+      <div><span class="prompt">deepak@research</span>:~$ mission</div>
+      <strong>Learn. Test ethically. Secure.</strong>
+      <div><span class="prompt">deepak@research</span>:~$ <i class="cursor"></i></div>
+    </div>
+  </div>
+</section>
+<section id="about"><div class="wrap">
+  <div class="sectiontag">01 / About me</div><h2 class="sectiontitle">Curious by nature. Security-minded by choice.</h2>
+  <p class="lead">I am Deepak Kumar Mishra, a first-semester Bachelor-level Computer Engineering student at Universal Engineering College. I am building my foundation in computing while developing a focused interest in cybersecurity, especially offensive security research. My long-term goal is to become an Offensive Security Researcher and contribute to making digital systems safer.</p>
+  <div class="grid" style="margin-top:28px">
+    <article class="card"><div class="icon">⌘</div><h3>My direction</h3><p>Grow into an offensive security researcher through continuous learning, hands-on practice, and responsible vulnerability research.</p></article>
+    <article class="card"><div class="icon">◎</div><h3>My approach</h3><p>Stay curious, work methodically, respect authorization boundaries, and communicate security findings clearly.</p></article>
+  </div>
+</div></section>
+<section id="skills"><div class="wrap">
+  <div class="sectiontag">02 / Technical toolkit</div><h2 class="sectiontitle">Skills &amp; interests</h2>
+  <p class="lead">Areas I am developing through study, research, and practical exploration.</p>
+  <div class="skills"><span class="chip">Cybersecurity Research</span><span class="chip">Penetration Testing</span><span class="chip">Offensive Security</span><span class="chip">Security Assessment</span><span class="chip">Vulnerability Research</span><span class="chip">Programming</span></div>
+  <p class="note">Skills and interests are presented as areas of focus; practical proficiency continues to develop.</p>
+</div></section>
+<section id="projects"><div class="wrap">
+  <div class="sectiontag">03 / Selected research</div><h2 class="sectiontitle">Project spotlight</h2>
+  <article class="card project">
+    <div class="meta">WEB SECURITY RESEARCH · NEPAL</div>
+    <h3>Security Check on .gov.np Domains of Nepal</h3>
+    <p>A research initiative focused on reviewing the security posture of Nepal's government web domains. The project is intended to build practical understanding of web security assessment, documentation, and responsible disclosure.</p>
+    <p class="note">All testing should be limited to systems where explicit authorization has been granted. No vulnerability findings or government affiliation are claimed here.</p>
+  </article>
+</div></section>
+<section id="experience"><div class="wrap">
+  <div class="sectiontag">04 / Experience &amp; education</div><h2 class="sectiontitle">Where I am building experience</h2>
+  <div class="timeline"><div class="when">PRESENT</div><div><h3>Computer Engineering Student</h3><p>Universal Engineering College · Bachelor level, First Semester</p></div></div>
+  <div class="timeline"><div class="when">2 YEARS</div><div><h3>Sales Department Experience</h3><p>Two years of experience in the sales department, developing communication and customer-facing skills.</p></div></div>
+</div></section>
+<section id="contact"><div class="wrap">
+  <div class="sectiontag">05 / Contact</div><h2 class="sectiontitle">Let's connect.</h2>
+  <div class="contactbox"><div><h3 style="margin:0 0 7px">Have a project or an opportunity?</h3><p>Reach out for collaboration, learning, or professional enquiries.</p></div>
+    <div class="contactlinks"><a href="mailto:dm936148@gmail.com">✉ Email me</a><a href="tel:+9779764399875">☎ Call me</a></div>
+  </div>
+  <p class="note">Email: dm936148@gmail.com · Phone: +977 9764399875</p>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> Deepak Kumar Mishra</span><span>Built with curiosity &amp; a security-first mindset.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
